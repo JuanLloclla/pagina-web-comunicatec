@@ -1,0 +1,13 @@
+$_SESSION['id'] = $row['id'];
+$_SESSION['correo'] = $correo;
+$_SESSION['usuario'] = $row['nombres'];
+$_SESSION['apellidos'] = $row['apellidos'];
+$_SESSION['contrasena'] = $contrasena;
+
+$_SESSION['tipoEntrega'] = $tipoEntrega;
+$_SESSION['tipoPago'] = $tipoPago;
+$_SESSION['numeroTarjeta'] = $numeroTarjeta;
+$_SESSION['mesVencimiento'] = $mesVencimiento;
+$_SESSION['anioVencimiento'] = $anioVencimiento;
+$_SESSION['cvv'] = $cvv;
+$_SESSION['dni'] = $dni;

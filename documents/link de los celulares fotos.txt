@@ -1,0 +1,20 @@
+ios
+
+15		https://www.falabella.com.pe/falabella-pe/product/prod17580067/IPHONE-15-256GB/20039960?exp=tienda&exp=tienda&rid=Recs%21PDP%21PE_FRetail%21Rec_1%21x%21Vistos_Juntos_FRetail%2120040004%2120039960%215%2114
+15 pro		 https://www.falabella.com.pe/falabella-pe/product/prod17580071/IPHONE-15-PRO-256GB/20039991
+15 pro max	https://www.falabella.com.pe/falabella-pe/product/prod17580072/IPHONE-15-PRO-MAX-256GB/20040004?exp=tienda
+14 pro max	https://www.falabella.com.pe/falabella-pe/product/prod16880480/Apple-iPhone-14-Pro-Max-128GB/19316384
+13    		 https://www.falabella.com.pe/falabella-pe/product/prod16650024/Celular-Apple-iPhone-13-128GB/18673460
+13 pro max	https://www.falabella.com.pe/falabella-pe/product/121411084/iPhone-13-Pro-Max-256GB-Azul-Sierra-Reacondicionado/121411086
+11		https://www.falabella.com.pe/falabella-pe/product/prod16650020/Celular-Apple-iPhone-11-128GB/18673445?exp=tienda
+14 		https://www.falabella.com.pe/falabella-pe/product/prod16880474/Apple-iPhone-14-128GB/19316354?exp=tienda
+
+
+galaxy s23		https://www.falabella.com.pe/falabella-pe/product/prod17120131/Galaxy-S23-256GB-8GB/19611487?exp=tienda
+galaxy z fold 3		https://peru-smart.com/producto/samsung-z-fold-3-5g-256gb-12gb-negro/
+galaxy z fold 4		https://www.promart.pe/samsung-z-fold-4-5g-512gb-12gb-negro-1000465123/p
+redmi note 12		https://tottus.falabella.com.pe/tottus-pe/product/118670632/redmi-note-12-4128gb-azul-hielo/118670633
+galaxy s21		https://www.falabella.com.pe/falabella-pe/product/121367483/Samsung-Galaxy-S21-5G-128GB-SM-G991U1-Single-Sim-Grey/121367484?rid=Recs%21PDP%21PE_F.com%21Rec_2%21x%21Similares_F.com%21121367490%21121367484%214%2118
+galaxy s20 ultra	https://www.falabella.com.pe/falabella-pe/product/119551216/Samsung-galaxy-s20-ultra-sm-g988u-128gb-gris/119551217?rid=Recs%21PDP%21PE_F.com%21Rec_1%21x%21Vistos_Juntos_F.com%21123966990%21119551217%213%2118
+Motorola Edge 40	https://www.falabella.com.pe/falabella-pe/product/prod17420133/Celular-Motorola-Edge-40-8GB-+-256GB/19895619?exp=tienda
+Xiaomi 13T  		https://www.falabella.com.pe/falabella-pe/product/prod17530429/Celular-Xiaomi-13T-256GB/19998526?exp=tienda

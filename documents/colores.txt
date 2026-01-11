@@ -1,0 +1,7 @@
+Azul claro: 0bb3c2
+Azul oscuro: #2E86C1
+
+Azul header y footer:
+#5499C7 Azul normal
+#2E86C1 Azul oscuro
+#85C1E9 Azul clarito
